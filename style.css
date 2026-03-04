@@ -1,0 +1,201 @@
+:root {
+    --gold: #d4af37;
+    --dark: #1a1a1a;
+    --glass: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f0f0f;
+    background-image: url('https://www.transparenttextures.com/patterns/black-paper.png');
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* Header Luxury */
+.main-header {
+    height: 300px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('image/header-bg.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.glass-header {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    padding: 30px 60px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+.ar-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.8rem;
+    margin-top: 10px;
+}
+
+.social-top {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-top a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.social-top a:hover { color: var(--gold); transform: translateY(-3px); }
+
+/* Hero Section */
+.hero-section {
+    height: 60vh;
+    background: url('image/hero.jpg') center/cover fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 40px;
+    border-radius: 50% 50% 0 0;
+}
+
+.hero-text { font-family: 'Playfair Display', serif; font-size: 2.5rem; }
+.hero-subtext { font-family: 'Cairo', sans-serif; font-size: 1.5rem; color: var(--gold); }
+
+/* Main Cards */
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow);
+    border-radius: 20px;
+}
+
+.main-container { padding: 50px 10%; }
+
+.about-card {
+    padding: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+    transition: 0.4s;
+}
+
+.about-card:hover { transform: scale(1.02); }
+
+.divider {
+    height: 2px;
+    background: var(--gold);
+    width: 100px;
+    margin: 20px auto;
+}
+
+/* Gallery Grid */
+.gallery-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.gallery-title span { font-family: 'Cairo', sans-serif; color: var(--gold); }
+
+.modern-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 60px;
+}
+
+.img-card {
+    border-radius: 15px;
+    overflow: hidden;
+    height: 300px;
+    border: 2px solid var(--gold);
+}
+
+.img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.img-card:hover img { transform: scale(1.1) rotate(2deg); }
+
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.detail-item {
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.detail-item:hover { background: rgba(212, 175, 55, 0.1); }
+
+.icon { font-size: 2.5rem; color: var(--gold); margin-bottom: 15px; display: block; }
+
+/* WhatsApp Floating */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25d366;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    z-index: 1000;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer {
+    background: #050505;
+    padding: 60px 10% 20px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.footer-logo { font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--gold); margin-bottom: 20px; }
+.footer-links { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; color: #ccc; }
+.footer-hr { border: 0.5px solid var(--glass-border); margin: 30px 0; }
+.copy { font-size: 0.8rem; opacity: 0.6; }
+
+@media (max-width: 768px) {
+    .main-title { font-size: 2rem; }
+    .main-container { padding: 30px 5%; }
+}
